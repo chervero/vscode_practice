@@ -1,1 +1,1 @@
-print("Hello from R")
+print("Good day from R")
